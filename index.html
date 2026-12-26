@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Birthday Room</title>
+<meta name="description" content="How many people until two share a birthday? People guess 183. The answer is 23, and you can watch it happen.">
+<meta property="og:title" content="The Birthday Room">
+<meta property="og:description" content="How many people until two share a birthday? People guess 183. The answer is 23, and you can watch it happen.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/birthday-room/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/birthday-room/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FF6392">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section class="t"><div><h1>Two people, one cake</h1><p style="font-size:23px;margin-top:16px">Guests arrive one at a time. Each has a random birthday. How many before two of them match? Lock in a guess.</p><div class="b"><label style="font-weight:600">My guess: <input type="number" id="gs" value="100" min="2" max="366" style="width:92px;font:800 24px Gabarito;border:0;border-bottom:5px solid var(--b);background:none"></label></div><div class="b"><button class="p" id="g1">Let one in</button><button id="ga">Until a match</button><button id="gr">Empty the room</button></div><p id="ms" aria-live="polite"></p></div><svg id="rg" viewBox="-330 -330 660 660" role="img" aria-label="Ring calendar of birthdays"></svg></section><section class="x y"><h2>It is not about you</h2><p>If you walk into a room of 23, the chance that someone shares your birthday is only about 6 percent. That is the number your gut is working out.</p><p>But the question was about any two people. And the number of possible pairs grows far faster than the number of people. Slide and look at the lines.</p><input type="range" id="pr" min="2" max="60" value="23" aria-label="People"><div id="pn" aria-live="polite"></div><div id="pg"></div></section><section class="x"><h2>Ten thousand parties</h2><p>Do not trust the formula. Throw the parties. Each bar is how often the first match came at that guest. The dark line is what theory predicts.</p><div class="b"><button id="sm">Run 10,000 parties</button></div><p id="so" aria-live="polite" style="font-weight:600;margin-top:12px"></p><div id="sg"></div></section><section class="x k"><h2>Why this keeps engineers awake</h2><p>Computers give files a fingerprint, a long number, and assume no two files share one. An attacker does not need to match your file. Any two that match will do. So they get the birthday bargain: a fingerprint with N possible values starts to collide after roughly the square root of N tries.</p><p>For birthdays, the square root of 365 is about 19. For a 64-bit fingerprint, it is a few billion, which a computer can manage. That is why modern ones use 256 bits.</p><h2 style="margin-top:50px">Real birthdays are lumpier</h2><p>In many countries more babies arrive in late summer, and fewer are delivered on weekends and holidays. Uneven birthdays make a match slightly more likely, not less. Twenty-three is, if anything, a cautious answer.</p></section>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
